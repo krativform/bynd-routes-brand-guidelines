@@ -1,0 +1,107 @@
+{
+  "Deep Bluish Green": {
+    "hex": "#0A3B25",
+    "rgb": [
+      10,
+      59,
+      37
+    ],
+    "generic_CMYK_percent": [
+      83,
+      0,
+      37,
+      77
+    ],
+    "contrast": {
+      "Deep Bluish Green": 1.0,
+      "Moderate Green": 1.758,
+      "Laurel Green": 6.153,
+      "Light Cream": 11.831,
+      "Tuscan Gold": 7.31
+    }
+  },
+  "Moderate Green": {
+    "hex": "#2A6151",
+    "rgb": [
+      42,
+      97,
+      81
+    ],
+    "generic_CMYK_percent": [
+      57,
+      0,
+      16,
+      62
+    ],
+    "contrast": {
+      "Deep Bluish Green": 1.758,
+      "Moderate Green": 1.0,
+      "Laurel Green": 3.501,
+      "Light Cream": 6.731,
+      "Tuscan Gold": 4.159
+    }
+  },
+  "Laurel Green": {
+    "hex": "#B2B7AA",
+    "rgb": [
+      178,
+      183,
+      170
+    ],
+    "generic_CMYK_percent": [
+      3,
+      0,
+      7,
+      28
+    ],
+    "contrast": {
+      "Deep Bluish Green": 6.153,
+      "Moderate Green": 3.501,
+      "Laurel Green": 1.0,
+      "Light Cream": 1.923,
+      "Tuscan Gold": 1.188
+    }
+  },
+  "Light Cream": {
+    "hex": "#FCF7F0",
+    "rgb": [
+      252,
+      247,
+      240
+    ],
+    "generic_CMYK_percent": [
+      0,
+      2,
+      5,
+      1
+    ],
+    "contrast": {
+      "Deep Bluish Green": 11.831,
+      "Moderate Green": 6.731,
+      "Laurel Green": 1.923,
+      "Light Cream": 1.0,
+      "Tuscan Gold": 1.619
+    }
+  },
+  "Tuscan Gold": {
+    "hex": "#D8C2A4",
+    "rgb": [
+      216,
+      194,
+      164
+    ],
+    "generic_CMYK_percent": [
+      0,
+      10,
+      24,
+      15
+    ],
+    "contrast": {
+      "Deep Bluish Green": 7.31,
+      "Moderate Green": 4.159,
+      "Laurel Green": 1.188,
+      "Light Cream": 1.619,
+      "Tuscan Gold": 1.0
+    }
+  }
+}

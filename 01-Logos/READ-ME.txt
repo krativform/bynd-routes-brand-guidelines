@@ -1,0 +1,22 @@
+BYND ROUTES    /    LOGO MASTER INDEX    /    1.0
+
+Choose Main-Vector for customer work. Use BR-Main-Primary.svg on Light Cream and BR-Main-Reverse.svg on Deep Bluish Green. The art has no background. Previews show suggested grounds. Keep the built-in canvas and preserve scale on both axes.
+
+Variant             Ink          Recommended ground
+Primary             #0A3B25      #FCF7F0
+Reverse             #FCF7F0      #0A3B25
+Secondary           #2A6151      #FCF7F0
+White               #FFFFFF      #0A3B25 or #2A6151
+Deep-green          #0A3B25      Light solid fields
+Mono-dark           #000000      Light single-colour printing
+Mono-light          #FFFFFF      Dark single-colour printing
+Tuscan-gold         #D8C2A4      #0A3B25 only
+Laurel-green        #B2B7AA      #0A3B25 only, icon only
+
+White and Mono-light share an ink. Primary and Deep-green also share an ink. Names distinguish intended uses. Black and white are technical exceptions. Gold ink here is a flat digital swatch, never a foil specification.
+
+Main and wordmark have their own files. Both use 11 original paths. One path coordinate differs slightly. The export process retains both sources independently. SVG is preferred for these two, with transparent PNG at 960 or 4096 px width as needed. No stacked composition was supplied.
+
+Icon and Mono use the same embedded 4781 × 5228 grayscale PNG mask inside the original viewBox and clip. The sole path is a clip boundary. The recolours use this exact grayscale image as a luminance mask with a coloured rectangle under it. This removes redundant filters and the colour bitmap without changing the mask, placement or edges. They are raster-backed SVGs. Browser and design-tool mask support varies. Use the transparent 640 or 3200 px PNG for broad compatibility. Do not enlarge past available resolution. Request an original outlined SVG, AI or PDF from the designer for true vector output, cutting or foil. Avoid automated tracing.
+
+Allow half the visible height around the mark. Proposed minima by file width are 132 CSS px or 32 mm horizontal and 28 px or 7 mm icon. Test physical proofs before committing to production.
